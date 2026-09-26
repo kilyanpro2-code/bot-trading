@@ -1,0 +1,8 @@
+.env
+journal.db
+STOP
+__pycache__/
+.venv/
+.pytest_cache/
+bot.log
+journal.db-*
